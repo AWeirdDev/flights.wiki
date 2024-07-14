@@ -1,1 +1,1 @@
-Welcome to the flights wiki!
+Welcome to the `flights` wiki! Since this page is still under construction, let's listen to the [latest song release](https://www.youtube.com/watch?v=g4mHPeMGTJM) from The Universe Itself (Close your eyes for full screen)!
